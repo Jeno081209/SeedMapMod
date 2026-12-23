@@ -1,0 +1,17 @@
+{
+  "type": "preload-native",
+  "name": "种子结构罗盘",
+  "author": "local",
+  "description": "实验性：在 Mod 菜单填写种子，自动按种子计算结构位置并以路径点/指南针绘制；有精确 Y 的显示高度差，无 Y 的显示方位与距离。",
+  "version": "1.1.0",
+  "entry": "libSeedMap.so",
+  "minecraft_versions": [
+    "1.26.66.*",
+    "26.66.*",
+    "1.26.6*",
+    "26.6*"
+  ],
+  "overwrite_files": [],
+  "overwrite_folders": [],
+  "icon": "icon.png"
+}
